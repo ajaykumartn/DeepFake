@@ -39,14 +39,8 @@ Thumbs.db
 
 # Project specific
 DATASET/
-*.h5
-*.hdf5
 visualizations/
 report_visualizations/
-
-# Keep model directory structure but ignore large files
-models/*.h5
-models/*.hdf5
 
 # Temporary files
 *.tmp
