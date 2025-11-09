@@ -1,0 +1,68 @@
+GitHub Push Instructions
+========================
+
+Your local repository is ready! Follow these steps to push to GitHub:
+
+STEP 1: Create a new repository on GitHub
+------------------------------------------
+1. Go to https://github.com/new
+2. Repository name: deepfake-detection (or your preferred name)
+3. Description: CNN-based deepfake detection system with 89% accuracy
+4. Make it Public or Private (your choice)
+5. DO NOT initialize with README, .gitignore, or license (we already have these)
+6. Click "Create repository"
+
+
+STEP 2: Add remote and push
+----------------------------
+After creating the repository, GitHub will show you commands. Use these:
+
+# Add your GitHub repository as remote (replace with your actual URL)
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+
+# Verify the remote was added
+git remote -v
+
+# Push to GitHub
+git branch -M main
+git push -u origin main
+
+
+ALTERNATIVE: If you prefer SSH
+-------------------------------
+git remote add origin git@github.com:YOUR_USERNAME/YOUR_REPO_NAME.git
+git branch -M main
+git push -u origin main
+
+
+WHAT'S ALREADY DONE:
+--------------------
+✓ Git repository initialized
+✓ .gitignore file created (excludes large files and datasets)
+✓ All code files committed
+✓ README.md updated and committed
+✓ Ready to push to GitHub
+
+
+WHAT'S EXCLUDED (in .gitignore):
+---------------------------------
+- DATASET/ folder (too large for GitHub)
+- *.h5 model files (too large, can be shared separately)
+- __pycache__/ and other Python artifacts
+- IDE configuration files
+- Temporary files
+
+
+AFTER PUSHING:
+--------------
+Your GitHub repository will contain:
+- README.md (clean, professional documentation)
+- All Python scripts (train, predict, etc.)
+- requirements.txt
+- Project structure
+- Presentation and report files
+- Training history JSON
+- Prediction outputs
+
+Note: The trained model (final_model.h5) is excluded due to size.
+You can share it via Google Drive or similar if needed.

@@ -39,8 +39,6 @@ Thumbs.db
 
 # Project specific
 DATASET/
-visualizations/
-report_visualizations/
 
 # Temporary files
 *.tmp
